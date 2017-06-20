@@ -8,3 +8,6 @@ Basic structure:
  - Background.java -> to separate the movement of the background from player.java
 
 Basic structure W.I.P
+
+MEMBERS OF GROUP!!! PLEASE ADD INFORMATION TO WIKI TO EXPLAIN CONCEPTS AND IDEAS AND TO ALSO EXPLAIN CHANGES IN GIT.
+- Mr. El
